@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Documentos locales de referencia (no publicar)
+/referencias/
+
+# Especificación local y archivos temporales o credenciales (no publicar)
+tasks.md
+*.tmp
+*.temp
+*.bak
+.env.*
+credentials*
+secrets*
+*.pem
+*.key

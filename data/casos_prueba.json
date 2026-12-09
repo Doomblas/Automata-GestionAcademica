@@ -1,0 +1,551 @@
+{
+  "descripcion": "Casos de referencia de la Fase 6 con resultado esperado independiente.",
+  "lexico": [
+    {
+      "tipo": "asignatura",
+      "valor": "MAT-101",
+      "esperado": true
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "INF-205",
+      "esperado": true
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "RED-302",
+      "esperado": true
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "PRO-401",
+      "esperado": true
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "BDT-502",
+      "esperado": true
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "SOF-601",
+      "esperado": true
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "AUT-703",
+      "esperado": true
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "SEG-804",
+      "esperado": true
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "AAA-000",
+      "esperado": true
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "ZZZ-999",
+      "esperado": true
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "MAT#101",
+      "esperado": false
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "IN-205",
+      "esperado": false
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "REDE-302",
+      "esperado": false
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "PRO-41",
+      "esperado": false
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "BDT-5021",
+      "esperado": false
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "sof-601",
+      "esperado": false
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "AUT703",
+      "esperado": false
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "SEG-8A4",
+      "esperado": false
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "123-ABC",
+      "esperado": false
+    },
+    {
+      "tipo": "asignatura",
+      "valor": "",
+      "esperado": false
+    },
+    {
+      "tipo": "aula",
+      "valor": "B1-202",
+      "esperado": true
+    },
+    {
+      "tipo": "aula",
+      "valor": "B2-305",
+      "esperado": true
+    },
+    {
+      "tipo": "aula",
+      "valor": "B3-101",
+      "esperado": true
+    },
+    {
+      "tipo": "aula",
+      "valor": "B4-404",
+      "esperado": true
+    },
+    {
+      "tipo": "aula",
+      "valor": "B0-000",
+      "esperado": true
+    },
+    {
+      "tipo": "aula",
+      "valor": "B9-999",
+      "esperado": true
+    },
+    {
+      "tipo": "aula",
+      "valor": "LAB-01",
+      "esperado": true
+    },
+    {
+      "tipo": "aula",
+      "valor": "LAB-03",
+      "esperado": true
+    },
+    {
+      "tipo": "aula",
+      "valor": "LAB-00",
+      "esperado": true
+    },
+    {
+      "tipo": "aula",
+      "valor": "LAB-99",
+      "esperado": true
+    },
+    {
+      "tipo": "aula",
+      "valor": "B1#202",
+      "esperado": false
+    },
+    {
+      "tipo": "aula",
+      "valor": "B2-35",
+      "esperado": false
+    },
+    {
+      "tipo": "aula",
+      "valor": "B3-1010",
+      "esperado": false
+    },
+    {
+      "tipo": "aula",
+      "valor": "B44-404",
+      "esperado": false
+    },
+    {
+      "tipo": "aula",
+      "valor": "B-202",
+      "esperado": false
+    },
+    {
+      "tipo": "aula",
+      "valor": "A9-999",
+      "esperado": false
+    },
+    {
+      "tipo": "aula",
+      "valor": "LAB-1",
+      "esperado": false
+    },
+    {
+      "tipo": "aula",
+      "valor": "LAB-003",
+      "esperado": false
+    },
+    {
+      "tipo": "aula",
+      "valor": "lab-03",
+      "esperado": false
+    },
+    {
+      "tipo": "aula",
+      "valor": "",
+      "esperado": false
+    },
+    {
+      "tipo": "franja",
+      "valor": "07:30-09:30",
+      "esperado": true
+    },
+    {
+      "tipo": "franja",
+      "valor": "09:30-11:30",
+      "esperado": true
+    },
+    {
+      "tipo": "franja",
+      "valor": "11:30-13:30",
+      "esperado": true
+    },
+    {
+      "tipo": "franja",
+      "valor": "14:00-16:00",
+      "esperado": true
+    },
+    {
+      "tipo": "franja",
+      "valor": "16:00-18:00",
+      "esperado": true
+    },
+    {
+      "tipo": "franja",
+      "valor": "18:00-20:00",
+      "esperado": true
+    },
+    {
+      "tipo": "franja",
+      "valor": "00:00-01:00",
+      "esperado": true
+    },
+    {
+      "tipo": "franja",
+      "valor": "22:00-23:59",
+      "esperado": true
+    },
+    {
+      "tipo": "franja",
+      "valor": "00:00-23:59",
+      "esperado": true
+    },
+    {
+      "tipo": "franja",
+      "valor": "12:00-12:01",
+      "esperado": true
+    },
+    {
+      "tipo": "franja",
+      "valor": "25:00-09:30",
+      "esperado": false
+    },
+    {
+      "tipo": "franja",
+      "valor": "09:60-11:30",
+      "esperado": false
+    },
+    {
+      "tipo": "franja",
+      "valor": "11:30-24:00",
+      "esperado": false
+    },
+    {
+      "tipo": "franja",
+      "valor": "14:00-16:75",
+      "esperado": false
+    },
+    {
+      "tipo": "franja",
+      "valor": "16.00-18.00",
+      "esperado": false
+    },
+    {
+      "tipo": "franja",
+      "valor": "18:00/20:00",
+      "esperado": false
+    },
+    {
+      "tipo": "franja",
+      "valor": "0:00-1:00",
+      "esperado": false
+    },
+    {
+      "tipo": "franja",
+      "valor": "022:00-23:59",
+      "esperado": false
+    },
+    {
+      "tipo": "franja",
+      "valor": "00:AA-23:59",
+      "esperado": false
+    },
+    {
+      "tipo": "franja",
+      "valor": "",
+      "esperado": false
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2026-PER1",
+      "esperado": true
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2026-PER2",
+      "esperado": true
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2027-PER1",
+      "esperado": true
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2027-PER2",
+      "esperado": true
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2025-2026",
+      "esperado": true
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2026-2027",
+      "esperado": true
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2027-2028",
+      "esperado": true
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2028-2029",
+      "esperado": true
+    },
+    {
+      "tipo": "periodo",
+      "valor": "0000-PER1",
+      "esperado": true
+    },
+    {
+      "tipo": "periodo",
+      "valor": "9999-PER2",
+      "esperado": true
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2026-PER3",
+      "esperado": false
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2026-PER0",
+      "esperado": false
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2027-per1",
+      "esperado": false
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2027PER2",
+      "esperado": false
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2025/2026",
+      "esperado": false
+    },
+    {
+      "tipo": "periodo",
+      "valor": "26-27",
+      "esperado": false
+    },
+    {
+      "tipo": "periodo",
+      "valor": "20277-2028",
+      "esperado": false
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2028-20A9",
+      "esperado": false
+    },
+    {
+      "tipo": "periodo",
+      "valor": "2026-PER01",
+      "esperado": false
+    },
+    {
+      "tipo": "periodo",
+      "valor": "",
+      "esperado": false
+    }
+  ],
+  "afd": [
+    {
+      "entrada": "sal",
+      "esperado": true,
+      "estado_final": "q2"
+    },
+    {
+      "entrada": "sax",
+      "esperado": true,
+      "estado_final": "q3"
+    },
+    {
+      "entrada": "salx",
+      "esperado": true,
+      "estado_final": "q3"
+    },
+    {
+      "entrada": "sr",
+      "esperado": true,
+      "estado_final": "q3"
+    },
+    {
+      "entrada": "sl",
+      "esperado": false,
+      "estado_final": "qe"
+    },
+    {
+      "entrada": "a1",
+      "esperado": false,
+      "estado_final": "qe"
+    },
+    {
+      "entrada": "saxa",
+      "esperado": false,
+      "estado_final": "qe"
+    },
+    {
+      "entrada": "sall",
+      "esperado": false,
+      "estado_final": "qe"
+    },
+    {
+      "entrada": "ssal",
+      "esperado": false,
+      "estado_final": "qe"
+    },
+    {
+      "entrada": "sx",
+      "esperado": false,
+      "estado_final": "qe"
+    },
+    {
+      "entrada": "sa",
+      "esperado": false,
+      "estado_final": "q1"
+    },
+    {
+      "entrada": "",
+      "esperado": false,
+      "estado_final": "qi"
+    }
+  ],
+  "glc": [
+    {
+      "entrada": "dbcrh;",
+      "esperado": true
+    },
+    {
+      "entrada": "dbcrh,bcrh;",
+      "esperado": true
+    },
+    {
+      "entrada": "dbcrh;dbcrh;",
+      "esperado": true
+    },
+    {
+      "entrada": "dbcrh,bcrh;dbcrh;",
+      "esperado": true
+    },
+    {
+      "entrada": "d;",
+      "esperado": false
+    },
+    {
+      "entrada": "dbcr;",
+      "esperado": false
+    },
+    {
+      "entrada": "dbcrh",
+      "esperado": false
+    },
+    {
+      "entrada": "dbcrh,;",
+      "esperado": false
+    },
+    {
+      "entrada": "bcrh;",
+      "esperado": false
+    },
+    {
+      "entrada": "dbrch;",
+      "esperado": false
+    }
+  ],
+  "adicionales": {
+    "afd": [
+      {
+        "entrada": "s",
+        "esperado": false,
+        "estado_final": "q0"
+      },
+      {
+        "entrada": "al",
+        "esperado": false,
+        "estado_final": "qe"
+      },
+      {
+        "entrada": "e",
+        "esperado": false,
+        "estado_final": "qe"
+      },
+      {
+        "entrada": "solicitar aprobar legalizar",
+        "esperado": true,
+        "estado_final": "q2"
+      }
+    ],
+    "glc": [
+      {
+        "entrada": "",
+        "esperado": false
+      },
+      {
+        "entrada": "S",
+        "esperado": false
+      },
+      {
+        "entrada": "dbcrh;dbcrh;dbcrh;",
+        "esperado": true
+      },
+      {
+        "entrada": "dbcrh,bcrh,bcrh;",
+        "esperado": true
+      }
+    ]
+  }
+}
