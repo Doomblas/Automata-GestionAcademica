@@ -143,18 +143,3 @@ Ran 46 tests ... OK
   `AppTest`.
 - No se ejecutó JFLAP directamente: se comparan los resultados reportados en el
   informe grupal.
-
-## Crédito
-
-Algoritmo de derivación adaptado de la plantilla y guía docente del curso. El
-desarrollo y las pruebas contaron con el apoyo de OpenCode; la revisión humana
-final es responsabilidad del grupo.
-
-## Demo de 7 minutos
-
-1. **Léxico (2 min):** `MAT-101`, `LAB-03`, `07:30-09:30` frente a `MAT#101`,
-   `LAB-003`, `25:00-09:30`.
-2. **AFD (2 min):** `sal`, `sax`, `sr` frente a `sl`, `saxa`, `sa`.
-3. **GLC (2 min):** `dbcrh;`, `dbcrh,bcrh;`, `dbcrh;dbcrh;` frente a `d;`,
-   `dbcr;`, `dbcrh`.
-4. **Integración (1 min):** ejecutar la demo y mostrar resultados por nivel.
